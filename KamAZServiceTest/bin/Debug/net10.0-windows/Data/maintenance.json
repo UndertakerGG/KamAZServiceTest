@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 2,
+    "CarModel": "\u041A\u0410\u041C\u0410\u0417-6520",
+    "RegistrationNumber": "\u0412456\u0412\u0412",
+    "Mileage": 32500,
+    "WorkDescription": "\u0417\u0430\u043C\u0435\u043D\u0430 \u0442\u043E\u0440\u043C\u043E\u0437\u043D\u044B\u0445 \u043A\u043E\u043B\u043E\u0434\u043E\u043A",
+    "ServiceDate": "2026-11-15T00:00:00"
+  },
+  {
+    "Id": 3,
+    "CarModel": "\u041A\u0410\u041C\u0410\u0417-43118",
+    "RegistrationNumber": "\u0415789\u0415\u0415",
+    "Mileage": 48700,
+    "WorkDescription": "\u0417\u0430\u043C\u0435\u043D\u0430 \u0432\u043E\u0437\u0434\u0443\u0448\u043D\u043E\u0433\u043E \u0444\u0438\u043B\u044C\u0442\u0440\u0430 \u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0434\u0432\u0438\u0433\u0430\u0442\u0435\u043B\u044F",
+    "ServiceDate": "2026-10-20T00:00:00"
+  },
+  {
+    "Id": 4,
+    "CarModel": "\u041A\u0410\u041C\u0410\u0417-54901",
+    "RegistrationNumber": "\u0410123\u0410\u0410",
+    "Mileage": 15000,
+    "WorkDescription": "\u0417\u0430\u043C\u0435\u043D\u0430 \u043C\u043E\u0442\u043E\u0440\u043D\u043E\u0433\u043E \u043C\u0430\u0441\u043B\u0430",
+    "ServiceDate": "2026-12-01T00:00:00"
+  }
+]
